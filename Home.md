@@ -10,6 +10,7 @@
   - AlexNet
   - VGG
   - GoogLeNet
+  - ResNet
 
 - Transfer Learning
     - https://github.com/udacity/CarND-Term1-Starter-Kit
